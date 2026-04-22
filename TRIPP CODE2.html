@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripp's Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #007BFF;
+        }
+        p {
+            font-size: 1.2em;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Tripp's Web!</h1>
+    <p>99.4</p>
+    <p>67</p>
+    <footer>
+        <p>&copy; 2026 Tripp's Web. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Me!</title>
+    <style>
+        /* Optional: Styling the link as a button */
+        .rickroll-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff0000;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .rickroll-link:hover {
+            background-color: #cc0000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Clickable link -->
+    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="rickroll-link">
+        Click here for a surprise!
+    </a>
+
+    <!-- Optional: JavaScript confirmation before redirect -->
+    <script>
+        const link = document.querySelector('.rickroll-link');
+        link.addEventListener('click', function(event) {
+            const confirmed = confirm('67');
+            if (!confirmed) {
+                event.preventDefault(); // Cancel redirect if user clicks "Cancel"
+            }
+        });
+    </script>
+</body>
+</html>
